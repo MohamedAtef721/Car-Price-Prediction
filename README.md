@@ -1,4 +1,4 @@
-# 🚗 Car Price Prediction Project
+# Car Price Prediction Project 🚗
 
 ## 📌 Project Overview
 
@@ -137,3 +137,4 @@ Cars_Predictions.sav
 ## ⭐ Conclusion
 
 This project showcases a complete end-to-end machine learning pipeline for regression problems and highlights practical data science skills applicable to real-world scenarios.
+
